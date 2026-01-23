@@ -37,6 +37,7 @@ def update_student():
     )
     db.commit()
     fetch_students()
+    clear_fields()
 
 def delete_student():
     cursor.execute(
